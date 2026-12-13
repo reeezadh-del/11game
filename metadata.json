@@ -1,0 +1,6 @@
+{
+  "name": "Vice Horizon",
+  "description": "High-graphics 3D open-world Vice coastal action driving game with dynamic shaders, traffic, missions, and custom supercars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

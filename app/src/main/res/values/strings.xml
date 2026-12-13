@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Vice Horizon</string>
+    <string name="cd_hero_art">Vice Horizon sunset coastal boulevard key art</string>
+    <string name="cd_garage_art">Vice Horizon neon underground supercar garage</string>
+    <string name="cd_minimap">City radar minimap</string>
+    <string name="cd_joystick">Movement and steering analog joystick</string>
+    <string name="cd_gas_pedal">Accelerate gas pedal</string>
+    <string name="cd_brake_drift">Brake and handbrake drift</string>
+    <string name="cd_nitro_boost">Activate nitro boost</string>
+    <string name="cd_vehicle_toggle">Enter or exit vehicle</string>
+    <string name="cd_camera_switch">Switch 3D camera angle</string>
+    <string name="cd_pause_menu">Open game menu</string>
+    <string name="cd_garage_open">Open supercar garage</string>
+    <string name="cd_missions_open">Open missions panel</string>
+</resources>
